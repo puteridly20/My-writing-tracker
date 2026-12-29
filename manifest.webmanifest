@@ -1,0 +1,9 @@
+{
+  "name": "My Writing Tracker",
+  "short_name": "Writing Tracker",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f3eb",
+  "theme_color": "#f7f3eb",
+  "description": "Your personal editorial workspace"
+}
